@@ -1,0 +1,21 @@
+{
+  "name": "jamconnector-bindings-wasm",
+  "type": "module",
+  "description": "wasm-bindgen JavaScript/TypeScript bindings for JamConnect",
+  "version": "0.1.0",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/darzid/JamConnect-Rust"
+  },
+  "files": [
+    "jamconnector_bindings_wasm_bg.wasm",
+    "jamconnector_bindings_wasm.js",
+    "jamconnector_bindings_wasm.d.ts"
+  ],
+  "main": "jamconnector_bindings_wasm.js",
+  "types": "jamconnector_bindings_wasm.d.ts",
+  "sideEffects": [
+    "./snippets/*"
+  ]
+}
